@@ -1,0 +1,4 @@
+grupo,K,joinpoints,aapc,aapc_ic_lo,aapc_ic_hi,metodo
+macae,1,2018,1.95,-0.01,3.95,Kim2000 perm-test; WLS contínuo; B=4499
+rj_mun,0,-,2.51,2.23,2.79,Kim2000 perm-test; WLS contínuo; B=4499
+rj_outro,0,-,2.34,2.07,2.61,Kim2000 perm-test; WLS contínuo; B=4499

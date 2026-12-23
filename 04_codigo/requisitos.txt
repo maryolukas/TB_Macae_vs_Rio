@@ -1,0 +1,42 @@
+# =====================================================
+# Projeto IC — TB Macaé vs RJ
+# Dependências Python 3.11+
+# =====================================================
+
+# --- Extração DATASUS ---
+# pysus 2.1.0 valida no Windows + Python 3.13 (testado 2026-05-26)
+pysus>=2.1.0
+# datasus-dbc decomprime .dbc para .dbf — NÃO use pyreaddbc (não compila no Windows)
+datasus-dbc>=0.1.3
+# dbfread já vem com pysus 2.x, mas pinado por segurança
+dbfread>=2.0.7
+
+# --- Manipulação de dados ---
+pandas>=2.2.0
+pyarrow>=16.0.0
+numpy>=1.26.0
+
+# --- Estatística ---
+scipy>=1.13.0
+statsmodels>=0.14.0
+
+# --- Visualização ---
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.20.0
+
+# --- Utilitários ---
+requests>=2.31.0
+tqdm>=4.66.0
+
+# --- Notebooks (opcional, para exploração interativa) ---
+jupyter>=1.0.0
+ipykernel>=6.29.0
+
+# --- Exportação de relatórios ---
+# Pandoc deve estar instalado no sistema (https://pandoc.org)
+# Para PDF: instalar TinyTeX ou MiKTeX
+
+# --- Linting/formatação (opcional) ---
+# ruff>=0.4.0
+# black>=24.0.0

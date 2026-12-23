@@ -1,0 +1,11 @@
+grupo,tipo,periodo,valor_pct,ic_lo,ic_hi
+macae,APC,2014-2018,-5.33,-10.14,-0.26
+macae,APC,2018-2023,8.18,4.17,12.34
+macae,AAPC,2014-2023,1.95,-0.01,3.95
+macae,_selecao,"K=1; k0=0 vs 2: p=0.0093 (α=0.0250), k0=1 vs 2: p=0.3827 (α=0.0500)",,,
+rj_mun,APC,2014-2023,2.51,2.23,2.79
+rj_mun,AAPC,2014-2023,2.51,2.23,2.79
+rj_mun,_selecao,K=0; k0=0 vs 2: p=0.2891 (α=0.0250),,,
+rj_outro,APC,2014-2023,2.34,2.07,2.61
+rj_outro,AAPC,2014-2023,2.34,2.07,2.61
+rj_outro,_selecao,K=0; k0=0 vs 2: p=0.0891 (α=0.0250),,,

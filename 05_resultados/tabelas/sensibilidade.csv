@@ -1,0 +1,9 @@
+analise,grupo,valor,n_anos
+Taxa padronizada média (FINAIS 2014-2019),macae,26.82,10
+Taxa padronizada média (FINAIS 2014-2019),rj_mun,52.78,10
+"Taxa padronizada média (TRATAMENTO=1, caso novo)",macae,39.0,10
+"Taxa padronizada média (TRATAMENTO=1, caso novo)",rj_mun,70.88,10
+Taxa padronizada média (exclui PPL),macae,44.0,10
+Taxa padronizada média (exclui PPL),rj_mun,79.87,10
+"Taxa padronizada média (REFERÊNCIA — todos os anos, todos os casos)",macae,47.64,10
+"Taxa padronizada média (REFERÊNCIA — todos os anos, todos os casos)",rj_mun,91.42,10
